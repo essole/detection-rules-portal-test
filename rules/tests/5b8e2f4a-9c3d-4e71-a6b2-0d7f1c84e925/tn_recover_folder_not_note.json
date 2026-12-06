@@ -1,0 +1,8 @@
+[
+  {
+    "TargetFilename": "C:\\Backup\\RECOVER-2026\\inventory.csv",
+    "Image": "C:\\Program Files\\Veeam\\Backup\\Veeam.Backup.Agent.exe",
+    "User": "NT AUTHORITY\\SYSTEM",
+    "Computer": "srv-08.example.invalid"
+  }
+]

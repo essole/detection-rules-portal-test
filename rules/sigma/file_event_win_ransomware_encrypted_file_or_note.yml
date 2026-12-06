@@ -1,0 +1,71 @@
+title: Possible Ransomware File Encryption - Known Encrypted Extension or Ransom Note Created
+id: 5b8e2f4a-9c3d-4e71-a6b2-0d7f1c84e925
+status: experimental
+description: |
+    Detects the creation or renaming of files that carry a file extension appended by well-known
+    ransomware families during encryption (e.g. LockBit, Ryuk, Conti, WannaCry, Akira, Black Basta,
+    Royal/BlackSuit, Medusa, Rhysida) or the drop of a ransom note whose file name is specific to
+    ransomware operations. Either indicates that file encryption is in progress on the host.
+references:
+    - https://attack.mitre.org/techniques/T1486/
+author: portal drafting worker
+date: 2026-12-06
+tags:
+    - attack.impact
+    - attack.t1486
+logsource:
+    product: windows
+    category: file_event
+detection:
+    selection_extension:
+        TargetFilename|endswith:
+            - '.lockbit'
+            - '.ryk'
+            - '.conti'
+            - '.wncry'
+            - '.wncryt'
+            - '.akira'
+            - '.basta'
+            - '.royal'
+            - '.royal_w'
+            - '.blacksuit'
+            - '.medusa'
+            - '.rhysida'
+            - '.8base'
+            - '.blackbyte'
+            - '.lockfile'
+    selection_note_exact:
+        TargetFilename|endswith:
+            - '\@Please_Read_Me@.txt'
+            - '\Restore-My-Files.txt'
+            - '\RyukReadMe.txt'
+            - '\RyukReadMe.html'
+            - '\akira_readme.txt'
+            - '\_readme.txt'
+            - '\!!!READ_ME_MEDUSA!!!.txt'
+            - '\CriticalBreachDetected.pdf'
+            - '\instructions_read_me.txt'
+    selection_note_generic:
+        TargetFilename|contains:
+            - 'HOW_TO_DECRYPT'
+            - 'HOW-TO-DECRYPT'
+            - 'DECRYPT_INSTRUCTION'
+            - 'DECRYPT-INSTRUCTION'
+            - 'HOW_TO_RECOVER_FILES'
+            - 'HOW_TO_RESTORE_FILES'
+            - 'YOUR_FILES_ARE_ENCRYPTED'
+            - 'FILES_ENCRYPTED'
+    selection_note_blackcat:
+        TargetFilename|contains: '\RECOVER-'
+        TargetFilename|endswith: '-FILES.txt'
+    condition: selection_extension or selection_note_exact or selection_note_generic or selection_note_blackcat
+fields:
+    - TargetFilename
+    - Image
+    - User
+    - Computer
+falsepositives:
+    - Authorised ransomware simulation or breach-and-attack-simulation exercises
+    - Malware analysts or security tooling unpacking ransomware samples on analysis hosts
+    - Rare legitimate files that happen to use one of the listed extensions
+level: high

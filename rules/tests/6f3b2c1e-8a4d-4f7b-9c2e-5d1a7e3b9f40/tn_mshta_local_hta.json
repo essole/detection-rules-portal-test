@@ -1,0 +1,9 @@
+[
+  {
+    "Image": "C:\\Windows\\System32\\mshta.exe",
+    "CommandLine": "\"C:\\Windows\\System32\\mshta.exe\" \"C:\\Program Files\\Vendor\\setup.hta\"",
+    "ParentImage": "C:\\Windows\\explorer.exe",
+    "User": "CONTOSO\\jdoe",
+    "Computer": "WS01.example.invalid"
+  }
+]

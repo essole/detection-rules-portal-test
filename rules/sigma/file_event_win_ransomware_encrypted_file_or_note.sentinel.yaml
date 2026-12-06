@@ -1,0 +1,30 @@
+severity: High
+query_frequency: PT5M
+query_period: PT5M
+trigger:
+  operator: GreaterThan
+  threshold: 0
+entity_mappings:
+  - entity_type: Host
+    field_mappings:
+      - identifier: HostName
+        column: Computer
+  - entity_type: Account
+    field_mappings:
+      - identifier: Name
+        column: SubjectUserName
+      - identifier: NTDomain
+        column: SubjectDomainName
+  - entity_type: File
+    field_mappings:
+      - identifier: Name
+        column: ObjectName
+incident:
+  create_incident: true
+  grouping:
+    enabled: true
+    reopen_closed_incident: false
+    lookback_duration: PT1H
+    matching_method: Selected
+    group_by_entities:
+      - Host

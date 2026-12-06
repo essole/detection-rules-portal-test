@@ -1,0 +1,8 @@
+[
+  {
+    "TargetFilename": "C:\\Users\\jdoe\\Documents\\BitLocker Recovery Key 1A2B3C4D.TXT",
+    "Image": "C:\\Windows\\System32\\FVEWizard.exe",
+    "User": "EXAMPLE\\jdoe",
+    "Computer": "ws-001.example.invalid"
+  }
+]

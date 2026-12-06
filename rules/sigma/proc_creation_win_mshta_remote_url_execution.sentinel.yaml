@@ -1,0 +1,27 @@
+severity: High
+query_frequency: PT1H
+query_period: PT1H
+trigger:
+  operator: GreaterThan
+  threshold: 0
+entity_mappings:
+  - entity_type: Host
+    field_mappings:
+      - identifier: HostName
+        column: Computer
+  - entity_type: Account
+    field_mappings:
+      - identifier: Name
+        column: SubjectUserName
+  - entity_type: Process
+    field_mappings:
+      - identifier: CommandLine
+        column: CommandLine
+incident:
+  create_incident: true
+  grouping:
+    enabled: true
+    lookback_duration: PT5H
+    matching_method: Selected
+    group_by_entities:
+      - Host

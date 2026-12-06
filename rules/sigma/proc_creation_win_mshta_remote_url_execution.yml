@@ -1,0 +1,29 @@
+title: Mshta Executing Remote HTA Via URL
+id: 6f3b2c1e-8a4d-4f7b-9c2e-5d1a7e3b9f40
+status: experimental
+description: |
+  Detects mshta.exe started with a URL (http, https or ftp) on its command line, i.e. fetching and running
+  an HTML Application from a remote server. Attackers use this signed Windows binary to proxy execution of
+  remotely hosted HTA/script payloads and bypass application control.
+references:
+  - https://attack.mitre.org/techniques/T1218/005/
+author: portal drafting worker
+date: 2026-12-06
+tags:
+  - attack.stealth
+  - attack.t1218.005
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_img:
+    Image|endswith: '\mshta.exe'
+  selection_url:
+    CommandLine|contains:
+      - 'http://'
+      - 'https://'
+      - 'ftp://'
+  condition: all of selection_*
+falsepositives:
+  - Legacy line-of-business or installer tooling that launches HTA applications from an internal web server
+level: high

@@ -1,0 +1,36 @@
+[
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "carol",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006e",
+    "SubStatus": "0xc0000072",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.55",
+    "WorkstationName": "WKS055"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "dave",
+    "TargetDomainName": "CORP",
+    "Status": "0xc0000234",
+    "SubStatus": "0x0",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.55",
+    "WorkstationName": "WKS055"
+  },
+  {
+    "EventID": 4771,
+    "Computer": "DC01.corp.example.invalid",
+    "TargetUserName": "erin",
+    "ServiceName": "krbtgt/CORP",
+    "Status": "0x12",
+    "PreAuthType": "2",
+    "IpAddress": "::ffff:198.51.100.56",
+    "IpPort": "50400"
+  }
+]

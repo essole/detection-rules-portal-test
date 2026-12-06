@@ -1,0 +1,62 @@
+[
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "alice",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS-ATTK"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "bob",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS-ATTK"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "carol",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS-ATTK"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "dave",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS-ATTK"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "svc_backup_old",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc0000064",
+    "LogonType": 3,
+    "AuthenticationPackageName": "NTLM",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS-ATTK"
+  }
+]

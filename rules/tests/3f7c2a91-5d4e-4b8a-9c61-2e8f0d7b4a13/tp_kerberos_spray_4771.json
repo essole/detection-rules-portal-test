@@ -1,0 +1,35 @@
+[
+  {
+    "EventID": 4771,
+    "Computer": "DC01.corp.example.invalid",
+    "TargetUserName": "erin",
+    "TargetSid": "S-1-5-21-1111111111-2222222222-3333333333-1105",
+    "ServiceName": "krbtgt/CORP",
+    "Status": "0x18",
+    "PreAuthType": "2",
+    "IpAddress": "::ffff:198.51.100.40",
+    "IpPort": "50211"
+  },
+  {
+    "EventID": 4771,
+    "Computer": "DC01.corp.example.invalid",
+    "TargetUserName": "frank",
+    "TargetSid": "S-1-5-21-1111111111-2222222222-3333333333-1106",
+    "ServiceName": "krbtgt/CORP",
+    "Status": "0x18",
+    "PreAuthType": "2",
+    "IpAddress": "::ffff:198.51.100.40",
+    "IpPort": "50212"
+  },
+  {
+    "EventID": 4771,
+    "Computer": "DC01.corp.example.invalid",
+    "TargetUserName": "grace",
+    "TargetSid": "S-1-5-21-1111111111-2222222222-3333333333-1107",
+    "ServiceName": "krbtgt/CORP",
+    "Status": "0x18",
+    "PreAuthType": "2",
+    "IpAddress": "::ffff:198.51.100.40",
+    "IpPort": "50213"
+  }
+]

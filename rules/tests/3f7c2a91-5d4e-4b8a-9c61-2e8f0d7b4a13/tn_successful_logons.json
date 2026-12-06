@@ -1,0 +1,22 @@
+[
+  {
+    "EventID": 4624,
+    "Computer": "FS01.corp.example.invalid",
+    "TargetUserName": "alice",
+    "TargetDomainName": "CORP",
+    "LogonType": 3,
+    "AuthenticationPackageName": "Kerberos",
+    "IpAddress": "198.51.100.23",
+    "WorkstationName": "WKS023"
+  },
+  {
+    "EventID": 4768,
+    "Computer": "DC01.corp.example.invalid",
+    "TargetUserName": "bob",
+    "ServiceName": "krbtgt",
+    "Status": "0x0",
+    "PreAuthType": "2",
+    "IpAddress": "::ffff:198.51.100.24",
+    "IpPort": "50500"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "EventID": 4625,
+    "Computer": "WKS010.corp.example.invalid",
+    "TargetUserName": "alice",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 2,
+    "AuthenticationPackageName": "Negotiate",
+    "IpAddress": "127.0.0.1",
+    "WorkstationName": "WKS010"
+  },
+  {
+    "EventID": 4625,
+    "Computer": "WKS011.corp.example.invalid",
+    "TargetUserName": "bob",
+    "TargetDomainName": "CORP",
+    "Status": "0xc000006d",
+    "SubStatus": "0xc000006a",
+    "LogonType": 7,
+    "AuthenticationPackageName": "Negotiate",
+    "IpAddress": "-",
+    "WorkstationName": "WKS011"
+  }
+]

@@ -1,0 +1,21 @@
+# portal-sim-attempt: 1
+# Placeholder written by the portal's development simulator. Not a real detection.
+title: "[SIMULATED DRAFT] CTI: CVE-2026-96170: Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally."
+id: 290360d7-c565-5f31-aca8-6de5fbd426c7
+status: experimental
+description: "Placeholder for portal request f836f814-6bfc-43cf-9aee-5286c4fe28f9. Replace before use."
+author: portal dev simulator
+date: 2026-01-01
+tags:
+  - attack.execution
+  - attack.t1059
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    CommandLine|contains: "portal-simulated-f836f8146bfc"
+  condition: selection
+falsepositives:
+  - None (placeholder that matches a marker string only)
+level: low
